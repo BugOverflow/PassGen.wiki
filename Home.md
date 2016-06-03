@@ -1,4 +1,5 @@
-
+# PassGen
+![](https://github.com/BugOverflow/PassGen/raw/master/GUI_Screen.png?raw=true "Пример графического интерфейса")
 
 1. [Что это такое?](https://github.com/BugOverflow/PassGen/wiki#%D0%A7%D1%82%D0%BE-%D1%8D%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5)
 2. [Наша команда](https://github.com/BugOverflow/PassGen/wiki#%D0%9D%D0%B0%D1%88%D0%B0-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0)
